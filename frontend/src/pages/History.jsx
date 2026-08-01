@@ -26,7 +26,7 @@ function History() {
     try {
 
       const res = await axios.get(
-        `http://127.0.0.1:5001/history/${currentUser.id}`
+        `https://ai-code-summarization-saas-1.onrender.com/history/${currentUser.id}`
       );
 
       setHistory(res.data);

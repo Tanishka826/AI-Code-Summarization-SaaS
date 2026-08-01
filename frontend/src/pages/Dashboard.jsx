@@ -64,7 +64,7 @@ const navigate = useNavigate();
       const code = await file.text();
 
       const response = await axios.post(
-        "http://127.0.0.1:5001/summarize",
+        "https://ai-code-summarization-saas-1.onrender.com/summarize",
         {
           code: code,
         }
@@ -73,7 +73,7 @@ const navigate = useNavigate();
       setSummary(response.data.summary);
       setOutput(response.data.summary);
 
-      await axios.post("http://127.0.0.1:5001/save-history", {
+      await axios.post("https://ai-code-summarization-saas-1.onrender.com/save-history", {
         user_id: currentUser.id,
         filename: file.name,
         language: file.name.split(".").pop(),
@@ -116,7 +116,7 @@ const navigate = useNavigate();
       const code = await file.text();
 
       const response = await axios.post(
-        "http://127.0.0.1:5001/documentation",
+        "https://ai-code-summarization-saas-1.onrender.com/documentation",
         {
           code: code,
         }
@@ -162,7 +162,7 @@ const navigate = useNavigate();
       const code = await file.text();
 
       const response = await axios.post(
-        "http://127.0.0.1:5001/readme",
+        "https://ai-code-summarization-saas-1.onrender.com/readme",
         {
           code: code,
         }
