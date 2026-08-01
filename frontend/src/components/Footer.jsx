@@ -2,7 +2,10 @@ import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 function Footer() {
   return (
-    <footer className="bg-slate-950 border-t border-slate-800 mt-20">
+    <footer
+      id="footer"
+      className="bg-slate-950 border-t border-slate-800 mt-20"
+    >
       <div className="max-w-7xl mx-auto px-8 py-14">
 
         <div className="grid md:grid-cols-4 gap-10">
