@@ -166,7 +166,7 @@ Every generated AI output is stored with:
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI-Code-Summarization-SaaS.git
+git clone https://github.com/Tanishka826/AI-Code-Summarization-SaaS.git
 ```
 
 ### Backend
