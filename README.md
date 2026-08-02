@@ -225,6 +225,11 @@ Features available inside Dashboard:
 
 ---
 
+# 🌐 Live Project
+
+- **Frontend (Vercel):** https://ai-code-summarization-saa-s.vercel.app/
+- **Backend API (Render):** https://ai-code-summarization-saas-1.onrender.com/
+
 ## 🎯 Future Improvements
 
 - Multi-language support
